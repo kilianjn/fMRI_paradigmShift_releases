@@ -82,7 +82,7 @@ defaults follow the published protocols, but check them against the protocol you
 | **Participant view** (centre) | Shows the screen at the playhead. ▶ / Space plays a preview of the run. |
 | **Inspector** (right) | Edit the selected block(s). With nothing selected: TR, dummy scans, background, run summary. |
 | **Timeline** (bottom) | Ruler in time *and* volumes. Click a block and the playhead jumps to it, so the participant view shows it. Grab the playhead's head (or click into the ruler) and drag to scrub through the run – it snaps to block edges, **Alt** = free. Drag blocks to move – if they don't fit into the gap where you hold them, a blue **insert** marker shows the nearest block boundary: release, and they are inserted there seamlessly (the blocks in between make room, the place they came from closes up, everything after both places keeps its timing; also for a Shift+click range of blocks, one Ctrl+Z undoes it). Drag edges to trim, everything snaps to the TR grid and to block edges (hold **Alt** to place freely). Right-click for more (duplicate, repeat ×N, split at playhead, close gaps…). With the mouse over the timeline (or after a click into it), **← / →** move the playhead block by block – to slide through the paradigm and look at every block in the participant view (the block is selected, nothing is moved). **Alt + ← / →** let the selected block trade places with the block before / after it – without gaps or overlaps; a Shift+click range (e.g. a whole trial of picture, rating and ITI) moves as one. **Home / End** go to the start / end. |
-| **✦ Quick design** | Builds a whole block design (ON/OFF, alternating or randomised) or an event-related design with jittered ITIs and optional ratings – from your pictures, sorted into conditions (see below). |
+| **✦ Quick design** | Builds a whole block design (ON/OFF, alternating or randomised), an event-related design with jittered ITIs and optional ratings, or a **custom** sequence (start, a part repeated N times, end) – from your pictures, sorted into conditions (see below). |
 | **⚙ Hardware** | List your inputs – the scanner trigger and the response buttons – and *live-test* them (lamps light up, measured TR is shown, built-in scanner simulator). Any manufacturer: key presses (HID) or serial. |
 | **Run in scanner** | Participant ID, session, run, screen → full-screen presentation that waits for the trigger. |
 | **File → Open for presenting…** | Open a paradigm read-only, straight to the run – for everyday clinical use (see below). |
@@ -107,6 +107,16 @@ removes pictures. The **event-related design** shows every picture once – all 
 by condition – and marks each event with its condition, so the onset files are split by condition. The **block design**
 uses the same conditions (one block per condition and cycle, the pictures share the block) plus *text conditions*
 (e.g. “TAP”). The dialog remembers its conditions while you work on the same paradigm.
+
+**Custom design** (third tab of the quick design): your own sequence on a small timeline in three rows – **Start**
+(shown once, e.g. an instruction and a baseline), **Repeat** (shown again and again) and **End** (shown once). Drag
+blocks from the palette – *Fixation, Image, Rating, Instruction, Pause* – into a row (or click one to add it after the
+selected block), drag blocks to reorder them or move them to another row. Each block is as wide as it is long. Click a
+block to set its length, its text (instructions) or where its picture comes from: the **next picture of all
+conditions in turn**, the **next picture of one condition**, or the **same picture as the picture block before** (a
+rating after its picture). *Repeat* runs a set number of times or **as often as there are pictures**, so every picture
+is shown once; pictures in random order or as sorted. A bar shows the whole run at a glance. Example: instruction +
+baseline, then picture → rating → fixation for every picture, then a closing baseline – built in a few clicks.
 
 **Timing in the quick design:** the **TR** is set right in the dialog (building the timeline sets it for the paradigm).
 *Times in* **seconds | TRs** switches every time field between seconds and TRs; next to each field the other unit is
@@ -363,6 +373,7 @@ Paradigms are saved as `*.paradigm.json` (picture paths stored relative to the f
 | ![](docs/screenshots/14_blurred_previews.png) Blurred previews | ![](docs/screenshots/23_syncbox_status.png) Trigger device status in the corner of the status bar |
 | ![](docs/screenshots/26_missing_media.png) Missing media after copying a project: one folder search links them all again | |
 | ![](docs/screenshots/24_quick_design_conditions.png) Quick design, event-related: pictures sorted into “negative” and “positive” | ![](docs/screenshots/25_quick_design_jitter.png) Jitter distribution: one slider per fixation length, like an equalizer |
+| ![](docs/screenshots/27_quick_design_custom.png) Custom design: start, a part repeated for every picture, end | |
 
 ## Credits
 
