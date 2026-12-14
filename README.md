@@ -174,6 +174,8 @@ participant's monitor and mirrors it in the main window – the participant and 
 (full screen on the chosen monitor, usually the projector). *Show on screen* lists the monitors by the name they
 report themselves over HDMI/DisplayPort – the name the Windows display settings show, e.g. “2: EPSON PJ ·
 1280×800” – with the main screen marked; the first screen that is not the main screen is preselected.
+The screens are looked up again whenever the run or function test dialog opens, and every two seconds while it is
+open – a projector plugged in after the start shows up (and is preselected unless you chose a screen yourself).
 On macOS the participant screen uses macOS's full screen, a Space of its own (as in Mission Control). With one
 screen, swipe with three fingers (or Ctrl+← / →) between it and the control room on your desktop. With a projector
 or second screen, keep *Displays have separate Spaces* switched on (System Settings → Desktop & Dock, the default),
