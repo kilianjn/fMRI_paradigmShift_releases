@@ -90,7 +90,7 @@ defaults follow the published protocols, but check them against the protocol you
 
 **Selecting blocks:** click a block, then **Shift+click** another one – everything in between is selected (e.g. to
 delete a whole stretch with **Del**; **Shift+Del** also closes the gap). **Ctrl+click** adds or removes single blocks,
-dragging over empty track space draws a selection frame.
+dragging over empty space on the timeline draws a selection frame.
 
 **Editing many blocks at once:** select several blocks of the same type (right-click → *Select all … blocks*,
 **Edit → Select…**, or *Edit all … blocks together* in the inspector). Every setting then applies to all of them;
