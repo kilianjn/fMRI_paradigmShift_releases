@@ -86,7 +86,7 @@ defaults follow the published protocols, but check them against the protocol you
 | **⚙ Hardware** | List your inputs – the scanner trigger and the response buttons – and *live-test* them (lamps light up, measured TR is shown, built-in scanner simulator). Any manufacturer: key presses (HID) or serial. |
 | **Run in scanner** | Participant ID, session, run, screen → full-screen presentation that waits for the trigger. |
 | **File → Open for presenting…** | Open a paradigm read-only, straight to the run – for everyday clinical use (see below). |
-| **✓ Function test** | Test screen for the participant: response buttons light up, scanner pulses flash, the display is checked. |
+| **✓ Function test** | Test screen for the participant: response buttons light up, scanner pulses flash, the display is checked – and the participant can **try every kind of answer block** (rating scale, matching, Go/No-Go, Stroop, flanker, N-back, MID) – the paradigm's own or a standard version – with grey shapes instead of the real pictures and without right or wrong. |
 
 **Selecting blocks:** click a block, then **Shift+click** another one – everything in between is selected (e.g. to
 delete a whole stretch with **Del**; **Shift+Del** also closes the gap). **Ctrl+click** adds or removes single blocks,
@@ -163,9 +163,12 @@ be changed by accident.
 ## Function test: buttons, scanner pulses, display
 
 **✓ Function test** in the toolbar (Ctrl+Shift+F, also in presentation mode) opens a test screen on the
-participant's monitor and mirrors it in the main window – the participant and you see the same thing:
+participant's monitor and mirrors it in the main window – the participant and you see the same thing. Its dialog
+only asks where: the screen, full screen, simulated pulses. What the participant sees, you choose on the control
+screen while the test runs. It starts with the check of the equipment:
 
-* every **response button** has a lamp that lights up when it is pressed and gets a green ring once it has worked;
+* every **response button** has a lamp that lights up when it is pressed and gets a green ring once it has worked
+  – with its **function name** (“Yes”) if it has one, the finger underneath;
 * a lamp flashes with every **scanner pulse**, with the count and the measured TR (or tick *Simulate scanner
   pulses* when no scanner is running);
 * **corner marks** show whether the projector shows the whole screen, and a slowly **drifting logo** (bouncing
@@ -177,6 +180,39 @@ participant's monitor and mirrors it in the main window – the participant and 
 | | |
 |---|---|
 | ![](docs/screenshots/18_function_test.png) The operator's view: mirror, checklist, inputs | ![](docs/screenshots/19_function_test_screen.png) …and the participant's test screen |
+
+### Trying the answer blocks
+
+A dry run of the paradigm would show the participant its pictures and questions before the measurement. Instead,
+the bar above the mirror (**Participant sees**) switches the participant's screen between the button test
+(**✓ Buttons & scanner**, the main test) and the tests in the **More tests** menu – one for every kind of answer
+block, whether the paradigm has such blocks or not. The menu lists the paradigm's own first (*From this
+paradigm*: built from its blocks – timing, buttons, scale, colours, letters); the others are *standard versions*
+from the built-in templates, on the setup's buttons and the paradigm's background. So the participant gets a feel
+for how answering works – calmly and without being told anything in advance:
+
+| Test | What the participant sees and does |
+|---|---|
+| **Rating scale** | The scale (its range, mode, buttons and colours) with a grey shape for its picture. The participant moves the marker and confirms – or presses a number's button – as often as they like, with no time limit; the confirmed answer stays a moment, then the scale starts again. Instead of the question it says only how to answer (“Move the marker and confirm”); tick *Show the scale's question and labels* to show them. With several different scales in the paradigm you choose one. |
+| **Matching** | Matching trials (Hariri) with grey shapes and the left/right buttons; the chosen side is framed as in the run. |
+| **Go / No-Go** | Go and No-Go letters in a new order (three No-Go in ten, never two in a row). |
+| **Stroop** | Colour words in coloured ink, in a new order. |
+| **Flanker** | Five arrows, the middle one counts, in a new order. |
+| **N-back** | Per level its cue, then a new letter sequence at the task's pace. |
+| **Reaction target (MID)** | After a wait, a white square flashes briefly – the moment to press (without cues and money). |
+| **Choice trials** | The paradigm's own other choice trials, pictures as grey shapes – only listed if it has such trials. |
+
+There is **no feedback and no score**: no “correct” or “wrong”, no points – feedback blocks aren't shown. A press
+only shows that it arrived – the rating marker moves, the matching frame appears, and on the other tests a small
+grey dot lights up for a moment at the bottom. Trials follow each other with a calm pause (at least a second,
+filled with the task's fixation) and start a new round after the last one; every test runs until you switch to
+another, *↺ Start again* starts it afresh. On your side the status line and the inputs list show what happened
+(“Matching, trial 3: Left index after 0.62 s”, “Rating scale: chose 3 after 2.1 s”) and whether the test is the
+paradigm's own or a standard version. Nothing is saved.
+
+| | |
+|---|---|
+| ![](docs/screenshots/28_function_test_menu.png) The tests to choose from: the paradigm's own and the standard versions | ![](docs/screenshots/29_function_test_matching.png) Matching with grey shapes instead of faces |
 
 ## During a run: control room & participant screen
 
@@ -290,6 +326,10 @@ participant's **response buttons** – and takes them the way most fMRI hardware
   one lights, click that input's key field and press the button. The buttons get finger names (*Left index*,
   *Right index* …), so the standard answers of the task blocks keep working. If blocks ask for a button the setup
   doesn't have (e.g. *Left index* with a single right-hand box), **Check paradigm** says so.
+* **Function names** – next to its name, every button can get a **function**: what it does in this paradigm
+  (*Yes*, *No*, *Next*, *Left*, a colour …). The participant sees it under the button's lamp in the function test, and
+  the control room shows answers with it – “Yes (Left thumb)” instead of just the finger. Optional;
+  a standard or imported scheme keeps the function names.
 * **Your own equipment** – *Input schemes → Export these inputs…* saves the trigger key and the inputs (names and
   keys, plus the rating defaults) as a small file, e.g. `Lab 3T.inputs.json`; *Import scheme…* takes it over again –
   on another computer, for another paradigm or after trying a standard scheme. A paradigm file can be imported the
