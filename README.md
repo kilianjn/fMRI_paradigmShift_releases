@@ -208,11 +208,31 @@ grey dot lights up for a moment at the bottom. Trials follow each other with a c
 filled with the task's fixation) and start a new round after the last one; every test runs until you switch to
 another, *↺ Start again* starts it afresh. On your side the status line and the inputs list show what happened
 (“Matching, trial 3: Left index after 0.62 s”, “Rating scale: chose 3 after 2.1 s”) and whether the test is the
-paradigm's own or a standard version. Nothing is saved.
+paradigm's own or a standard version. Nothing is saved – except a button mapping you change (below).
+
+**Button mapping.** Next to the checklist, every test shows which button does what in it – and that differs from
+block to block, as set in the timeline: *Move left / Move right / Confirm* (or one button per value) for the rating
+scale, *Left picture / Right picture* for matching, one button per ink for Stroop (*Red ink → Left thumb*), the
+middle arrow's direction for the flanker, *Target* for N-back, *Go – press* for Go/No-Go, and for the paradigm's
+own choice trials one line per answer, named after the trials' texts. A lamp in front of each function lights up
+when its button is pressed, so you can check with the participant that the right finger does the right thing.
+Each function has a menu to give it another button:
+
+* for a test **from this paradigm** the new button goes into all of the paradigm's blocks of that test at once
+  (“From the paradigm's 96 Stroop trials”) – right answers included – and into the instruction screen's line
+  that names it, if it still reads as the template wrote it (“RED ink  →  Left thumb”); in the editor that is one
+  step that **Ctrl+Z** undoes. In presentation mode (*Open for presenting*) it applies to the runs of that session
+  only and the file is not changed;
+* for a **standard version** it applies to the test only (until the program is closed).
+
+If the blocks of a test use different buttons for one function, the menu shows the most common one and how many
+blocks use another (“12 use another”) – choosing one sets it for all. Two functions on the same button are marked
+(“⚠ same as Blue ink”), and a button the setup doesn't have (“⚠ Left middle – not in the setup”).
 
 | | |
 |---|---|
 | ![](docs/screenshots/28_function_test_menu.png) The tests to choose from: the paradigm's own and the standard versions | ![](docs/screenshots/29_function_test_matching.png) Matching with grey shapes instead of faces |
+| ![](docs/screenshots/30_function_test_mapping.png) The Stroop test with its button mapping: one button per ink | |
 
 ## During a run: control room & participant screen
 
