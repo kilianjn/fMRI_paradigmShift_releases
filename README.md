@@ -28,7 +28,7 @@ the **[latest release](https://github.com/kilianjn/fMRI_paradigmShift_releases/r
 
 Ready-made paradigms (Hariri, Go/No-Go, Stroop, MID, emotion regulation …) come from **File → New from template…** (Ctrl+T).
 You can also pass a file on the command line: `paradigmshift my_task.paradigm.json` – or
-`paradigmshift --present my_task.paradigm.json` to open it read-only, straight to the run (see
+`paradigmshift --present my_task.paradigm.json` to open it read-only for presenting (see
 [Presentation mode](#presentation-mode-for-everyday-clinical-use)).
 
 ## Paradigm modules
@@ -85,7 +85,7 @@ defaults follow the published protocols, but check them against the protocol you
 | **✦ Quick design** | Builds a whole block design (ON/OFF, alternating or randomised), an event-related design with jittered ITIs and optional ratings, or a **custom** sequence (start, a part repeated N times, end) – from your pictures, sorted into conditions (see below). |
 | **⚙ Hardware** | List your inputs – the scanner trigger and the response buttons – and *live-test* them (lamps light up, measured TR is shown, built-in scanner simulator). Any manufacturer: key presses (HID) or serial. |
 | **Run in scanner** | Participant ID, session, run, screen → full-screen presentation that waits for the trigger. |
-| **File → Open for presenting…** | Open a paradigm read-only, straight to the run – for everyday clinical use (see below). |
+| **File → Open for presenting…** | Open a paradigm read-only, on a simple page from which it is run – for everyday clinical use (see below). |
 | **✓ Function test** | Test screen for the participant: response buttons light up, scanner pulses flash, the display is checked – and the participant can **try every kind of answer block** (rating scale, matching, Go/No-Go, Stroop, flanker, N-back, MID) – the paradigm's own or a standard version – with grey shapes instead of the real pictures and without right or wrong. |
 
 **Selecting blocks:** click a block, then **Shift+click** another one – everything in between is selected (e.g. to
@@ -145,13 +145,14 @@ separate preference blurs the control-room mirror. The participant's screen alwa
 
 ## Presentation mode (for everyday clinical use)
 
-**File → Open for presenting…** (Ctrl+Shift+O) opens a paradigm **read-only**
-and goes straight to the run dialog (participant, run number, screen …) – the editor never opens, so nothing can
-be changed by accident.
+**File → Open for presenting…** (Ctrl+Shift+O) opens a paradigm **read-only** on a simple page with the
+paradigm's facts and a big **▶ Run in scanner…** button – the editor never opens, so nothing can be changed by
+accident.
 
-* After a run you come back to a simple page with the paradigm's facts and a big **▶ Run in scanner…** button.
-  The next run continues with the same participant and the next run number (the *Simulate scanner* option is
-  never carried over).
+* First check the equipment with **✓ Function test** at the top – it uses the paradigm's own inputs – then click
+  **▶ Run in scanner…** (F5) for the run dialog (participant, run number, screen …).
+* After a run you come back to this page. The next run continues with the same participant and the next run
+  number (the *Simulate scanner* option is never carried over).
 * Settings chosen there – screen, dummy scans, hardware (**⚙ Hardware**) – apply to these runs only; the file is
   never written.
 * **Open another…** presents another paradigm, **Back to the editor** leaves presentation mode.
